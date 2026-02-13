@@ -5,14 +5,14 @@ Directory for Remote Team Tools
 
 ## 📑 Table of Contents
 
-- [Communication Tools (2)](#communication-tools)
+- [Communication Tools (7)](#communication-tools)
 - [Project Management (6)](#project-management)
 - [Document Management (3)](#document-management)
-- [Task Management (4)](#task-management)
+- [Task Management (5)](#task-management)
 - [Cloud Storage (2)](#cloud-storage)
-- [Employee Engagement (1)](#employee-engagement)
+- [Employee Engagement (4)](#employee-engagement)
 - [Scheduling & Time Management (1)](#scheduling--time-management)
-- [Team Communication (7)](#team-communication)
+- [Team Communication (9)](#team-communication)
 - [Time Tracking (3)](#time-tracking)
 - [Workflow Automation (1)](#workflow-automation)
 
@@ -21,6 +21,11 @@ Directory for Remote Team Tools
 
 - [Loom](https://www.loom.com) - An AI-powered video messaging platform for asynchronous communication, allowing teams to record and share screen and camera videos with automatic transcription, summaries, and chapter generation. Part of the Atlassian suite, Loom reduces meeting overhead for distributed teams. ([Read more](/details/loom.md)) `Video Messaging` `Asynchronous Communication` `Ai Powered`
 - [Slack](https://slack.com) - Real-time messaging platform with channels, direct messages, and 2,500+ app integrations. ([Read more](/details/slack.md)) `Real Time` `team collaboration` `Cloud Based`
+- [Canva](https://www.canva.com) - Drag-and-drop design platform with built-in whiteboard and collaboration features for creating visual content, presentations, and documents. Enables non-designers to create professional graphics for team communication. ([Read more](/details/canva.md)) `Visual Collaboration` `Design` `Real Time Collaboration`
+- [FigJam](https://www.figma.com/figjam/) - Collaborative whiteboard and brainstorming tool by Figma designed for teams to ideate, solve problems, and run interactive workshops together in real-time. Features interactive templates, stickies, infinite canvas, and seamless Figma integration. ([Read more](/details/figjam.md)) `Whiteboarding` `Visual Collaboration` `Real Time Collaboration`
+- [Hyperise](https://hyperise.io) - Personalized video tool that automatically generates personalized video messages at scale. Helps remote teams create authentic, one-to-one communication at scale for outreach, onboarding, and team engagement. ([Read more](/details/hyperise.md)) `Video Messaging` `Asynchronous Communication` `Automation`
+- [Lucidspark](https://lucid.co/lucidspark) - Virtual whiteboard and brainstorming platform designed for remote teams to visualize ideas, collaborate in real-time, and create deliverables from brainstorming sessions. Includes templates for standups, sprint planning, and retrospectives. ([Read more](/details/lucidspark.md)) `Whiteboarding` `Visual Collaboration` `Real Time Collaboration`
+- [Otter.ai](https://otter.ai) - AI-powered meeting transcription and note-taking platform that automatically records, transcribes, and summarizes meetings for remote teams. Helps teams stay on the same page with searchable meeting records and action item tracking. ([Read more](/details/otter-ai.md)) `Ai Powered` `Meeting Transcription` `Team Collaboration`
 
 ## Project Management
 
@@ -42,6 +47,7 @@ Directory for Remote Team Tools
 - [Jira](https://www.atlassian.com/software/jira) - A comprehensive issue and project tracking software by Atlassian designed for software development teams. Jira supports agile methodologies with Scrum and Kanban boards, customizable workflows, and extensive integrations, making it the industry standard for development team collaboration. ([Read more](/details/jira.md)) `Issue Tracking` `Agile` `Project Management`
 - [ClickUp](https://clickup.com) - Customizable task management platform with scheduling, ClickApps, and Microsoft Teams integration. ([Read more](/details/clickup.md)) `Customization` `Scheduling` `Microsoft-Teams-integration`
 - [Linear](https://linear.app) - Agile issue tracking with real-time sync, keyboard-first interface, and cycle-based workload management. ([Read more](/details/linear.md)) `Agile` `Issue Tracking` `Project Management`
+- [Sunsama](https://sunsama.com) - Daily team planning and focus tool that helps remote teams organize priorities, stay focused, and maintain asynchronous communication. Integrates with existing tools to create a unified daily workflow. ([Read more](/details/sunsama.md)) `Daily Planning` `Focus` `Team Collaboration`
 - [Trello](https://trello.com) - Visual project management with drag-and-drop cards, boards, and real-time collaboration. ([Read more](/details/trello.md)) `Agile` `Visual Boards` `Microsoft-Teams-integration`
 
 ## Cloud Storage
@@ -51,6 +57,9 @@ Directory for Remote Team Tools
 
 ## Employee Engagement
 
+- [Gusto](https://gusto.com) - All-in-one HR and payroll platform that automates payroll processing, tax compliance, benefits administration, and time tracking for remote teams. Highly rated for ease of use and customer satisfaction. ([Read more](/details/gusto.md)) `Payroll` `Hr Management` `Time Tracking`
+- [Paycor](https://www.paycor.com) - Cloud-based HR and payroll platform that connects payroll with time tracking, HR management, talent development, and benefits administration. Provides end-to-end workforce management for distributed teams. ([Read more](/details/paycor.md)) `Payroll` `Hr Management` `Workforce Management`
+- [Rippling](https://www.rippling.com) - Comprehensive workforce management platform that unifies HR, payroll, benefits, IT, and finance for distributed teams. Provides end-to-end workforce management with seamless data flow across all systems. ([Read more](/details/rippling.md)) `All In One` `Payroll` `Workforce Management`
 - [Workday Peakon Employee Voice](https://www.peakon.com/) - Employee engagement platform with integrated surveys, instant insights, and Microsoft Teams integration. ([Read more](/details/workday-peakon-employee-voice.md)) `Survey` `Engagement` `Microsoft Teams`
 
 ## Scheduling & Time Management
@@ -59,9 +68,11 @@ Directory for Remote Team Tools
 
 ## Team Communication
 
+- [1Password](https://1password.com) - Team password manager and secrets management solution that provides secure credential storage, credential sharing, and access control for distributed teams. Features zero-knowledge encryption and enterprise-grade security. ([Read more](/details/1password.md)) `Security` `Team Collaboration` `Cloud Based`
 - [Fellow](https://fellow.ai) - An AI meeting notetaker that records, transcribes, and summarizes meetings across all major video conferencing platforms. Fellow extracts decisions and action items automatically and integrates with CRM, project management, and communication tools to automate post-meeting workflows. ([Read more](/details/fellow.md)) `Ai Powered` `Meeting Transcription` `Automation`
 - [Flock](https://www.flock.com/) - Team communication platform with chat, video conferencing, file sharing, and app integrations. ([Read more](/details/flock.md)) `Chat` `Video Conferencing` `Integrations`
 - [Google Meet](https://meet.google.com) - Video conferencing with Google Workspace integration, screen sharing, and cloud recording. ([Read more](/details/google-meet.md)) `Video Conferencing` `Google Workspace` `Collaboration`
+- [Keeper Password Manager](https://www.keepersecurity.com/enterprise-password-manager.html) - Zero-knowledge enterprise password manager and secrets management solution designed for teams that require end-to-end encryption, zero-trust security, and secure credential sharing across remote workforces. ([Read more](/details/keeper.md)) `Security` `Team Collaboration` `Zero Trust`
 - [Lark](https://www.larksuite.com) - An all-in-one productivity superapp that integrates chat, video conferencing, document collaboration, project management, and workflow automation in a single unified platform. Developed by ByteDance, Lark provides a complete alternative to using multiple disparate tools for remote team communication and collaboration. ([Read more](/details/lark.md)) `All In One` `Collaboration` `Workflow Automation`
 - [Microsoft Teams](https://www.microsoft.com/en-us/microsoft-teams/group-chat-software) - All-in-one collaboration platform with chat, video meetings, file sharing, and Microsoft 365 integration. ([Read more](/details/microsoft-teams.md)) `Video Conferencing` `Chat` `Microsoft 365`
 - [Sembly AI](https://www.sembly.ai) - An AI-powered meeting assistant that automates meeting transcription, summarization, and collaboration workflows. Sembly captures multilingual meetings, extracts key decisions and action items, and integrates with team communication platforms to turn meetings into actionable insights and organized documentation. ([Read more](/details/sembly-ai.md)) `Ai Powered` `Meeting Transcription` `Workflow Automation`
