@@ -6,13 +6,15 @@ Directory for Remote Team Tools
 ## 📑 Table of Contents
 
 - [Communication Tools (2)](#communication-tools)
-- [Project Management (4)](#project-management)
+- [Project Management (6)](#project-management)
 - [Document Management (3)](#document-management)
 - [Task Management (4)](#task-management)
 - [Cloud Storage (2)](#cloud-storage)
 - [Employee Engagement (1)](#employee-engagement)
-- [Team Communication (4)](#team-communication)
-- [Time Tracking (2)](#time-tracking)
+- [Scheduling & Time Management (1)](#scheduling--time-management)
+- [Team Communication (7)](#team-communication)
+- [Time Tracking (3)](#time-tracking)
+- [Workflow Automation (1)](#workflow-automation)
 
 
 ## Communication Tools
@@ -25,7 +27,9 @@ Directory for Remote Team Tools
 - [Miro](https://miro.com) - A digital whiteboarding and visual collaboration platform with an infinite canvas for brainstorming, planning, and designing. Miro features AI-powered clustering, 5,000+ templates, and real-time collaboration tools designed for distributed teams to ideate and visualize projects together. ([Read more](/details/miro.md)) `Visual Collaboration` `Whiteboarding` `Real Time Collaboration`
 - [Monday.com](https://monday.com) - A flexible work management platform offering visual project management with Gantt charts, roadmaps, and customizable dashboards. Monday.com supports multiple methodologies (Kanban, Scrum, Waterfall) and features AI automation through Monday Sidekick for cross-functional team collaboration. ([Read more](/details/mondaycom.md)) `Project Management` `Workflow Automation` `Customization`
 - [Asana](https://asana.com) - Cloud-based project management tool with task tracking, Kanban boards, Gantt charts, and 100+ integrations. ([Read more](/details/asana.md)) `task management` `team collaboration` `Cloud Based`
+- [Basecamp](https://basecamp.com) - A simple, user-friendly project management platform that keeps remote teams organized and connected through centralized communication, task management, and file sharing. Basecamp is designed for teams that prefer simplicity over complexity, with an asynchronous-first approach ideal for distributed teams across time zones. ([Read more](/details/basecamp.md)) `Asynchronous Communication` `Team Collaboration` `Project Tracking`
 - [Mural](https://www.mural.co) - An AI-powered visual collaboration workspace designed for structured facilitation and collaborative design thinking. Mural provides method guides, template libraries, and intelligent features like mind mapping and clustering, trusted by 95% of the Fortune 100 for collaborative innovation. ([Read more](/details/mural.md)) `Visual Collaboration` `Design Thinking` `Real Time Collaboration`
+- [Wrike](https://www.wrike.com) - An enterprise-level work management platform that provides powerful project management, team collaboration, and workflow automation capabilities. Wrike supports agile and waterfall methodologies and features AI-powered tools for task management, reporting, and productivity optimization across distributed teams. ([Read more](/details/wrike.md)) `Work Management` `Ai Powered` `Workflow Automation`
 
 ## Document Management
 
@@ -49,17 +53,29 @@ Directory for Remote Team Tools
 
 - [Workday Peakon Employee Voice](https://www.peakon.com/) - Employee engagement platform with integrated surveys, instant insights, and Microsoft Teams integration. ([Read more](/details/workday-peakon-employee-voice.md)) `Survey` `Engagement` `Microsoft Teams`
 
+## Scheduling & Time Management
+
+- [Calendly](https://calendly.com) - A scheduling automation platform that eliminates back-and-forth emails by allowing clients and team members to book meetings directly from your calendar. Calendly integrates with Google, Outlook, Office 365, and other calendar systems to manage availability across multiple time zones automatically. ([Read more](/details/calendly.md)) `Scheduling` `Automation` `Time Zone Management`
+
 ## Team Communication
 
+- [Fellow](https://fellow.ai) - An AI meeting notetaker that records, transcribes, and summarizes meetings across all major video conferencing platforms. Fellow extracts decisions and action items automatically and integrates with CRM, project management, and communication tools to automate post-meeting workflows. ([Read more](/details/fellow.md)) `Ai Powered` `Meeting Transcription` `Automation`
 - [Flock](https://www.flock.com/) - Team communication platform with chat, video conferencing, file sharing, and app integrations. ([Read more](/details/flock.md)) `Chat` `Video Conferencing` `Integrations`
 - [Google Meet](https://meet.google.com) - Video conferencing with Google Workspace integration, screen sharing, and cloud recording. ([Read more](/details/google-meet.md)) `Video Conferencing` `Google Workspace` `Collaboration`
+- [Lark](https://www.larksuite.com) - An all-in-one productivity superapp that integrates chat, video conferencing, document collaboration, project management, and workflow automation in a single unified platform. Developed by ByteDance, Lark provides a complete alternative to using multiple disparate tools for remote team communication and collaboration. ([Read more](/details/lark.md)) `All In One` `Collaboration` `Workflow Automation`
 - [Microsoft Teams](https://www.microsoft.com/en-us/microsoft-teams/group-chat-software) - All-in-one collaboration platform with chat, video meetings, file sharing, and Microsoft 365 integration. ([Read more](/details/microsoft-teams.md)) `Video Conferencing` `Chat` `Microsoft 365`
+- [Sembly AI](https://www.sembly.ai) - An AI-powered meeting assistant that automates meeting transcription, summarization, and collaboration workflows. Sembly captures multilingual meetings, extracts key decisions and action items, and integrates with team communication platforms to turn meetings into actionable insights and organized documentation. ([Read more](/details/sembly-ai.md)) `Ai Powered` `Meeting Transcription` `Workflow Automation`
 - [Zoom](https://zoom.us) - Video conferencing platform with screen sharing, recording, and meeting transcription. ([Read more](/details/zoom.md)) `Video Conferencing` `Remote Work` `Collaboration`
 
 ## Time Tracking
 
 - [Clockify](https://clockify.me) - Free time tracking tool with unlimited timers, detailed reports, and integrations with Jira, Trello, and Asana. ([Read more](/details/clockify.md)) `time tracking` `project management` `Free`
+- [Hubstaff](https://hubstaff.com) - A comprehensive time tracking and workforce management platform for remote, hybrid, and field teams. Hubstaff combines automated time tracking with activity monitoring, detailed reporting, and integrations with project management and payroll tools to help organizations track productivity and manage distributed teams effectively. ([Read more](/details/hubstaff.md)) `Time Tracking` `Workforce Management` `Productivity Monitoring`
 - [Toggl Track](https://toggl.com/track) - Time tracking and invoicing tool with 100+ integrations, detailed reports, and team management. ([Read more](/details/toggl-track.md)) `time tracking` `project management` `Billing`
+
+## Workflow Automation
+
+- [Zapier](https://zapier.com) - A leading workflow automation platform that connects 8,000+ applications without coding, enabling remote teams to automate data movement between tools and build complex automation workflows. Zapier helps eliminate manual, repetitive tasks and ensures information flows seamlessly across your tech stack. ([Read more](/details/zapier.md)) `Automation` `Integrations` `Workflow`
 
 
 ## ™️ Legal
