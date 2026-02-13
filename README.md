@@ -5,22 +5,49 @@ Directory for Remote Team Tools
 
 ## 📑 Table of Contents
 
-- [Team Communication (5)](#team-communication)
+- [Communication Tools (1)](#communication-tools)
+- [Cloud Storage (2)](#cloud-storage)
 - [Document Management (1)](#document-management)
 - [Employee Engagement (1)](#employee-engagement)
 - [Project Management (1)](#project-management)
 - [Task Management (3)](#task-management)
+- [Team Communication (4)](#team-communication)
+- [Time Tracking (2)](#time-tracking)
 
 
-## Team Communication
+## Communication Tools
 
-- [Slack](https://slack.com) - Slack is a channel-based communication platform that streamlines professional teamwork with real-time messaging, integrations, and collaboration tools for remote teams.
+- [Slack](https://slack.com) - Slack is a real-time messaging and collaboration platform designed for remote teams. It allows for seamless communication through channels, direct messages, and integrations with other productivity tools.
 
-Organizes communication into project-specific channels, supports file sharing, and integrates with major business apps like Google Workspace and Microsoft Teams. ([Read more](/details/slack.md)) `Chat` `Integrations` `Remote Work`
-- [Flock](https://www.flock.com/) - A team collaboration platform offering integrated chat, video conferencing, file sharing, and app integrations to streamline remote team workflows. ([Read more](/details/flock.md)) `Chat` `Video Conferencing` `Integrations`
-- [Google Meet](https://meet.google.com) - A secure video conferencing tool integrated with Google Workspace, offering real-time collaboration, screen sharing, and extended meeting durations for remote teams. ([Read more](/details/google-meet.md)) `Video Conferencing` `Google Workspace` `Collaboration`
-- [Microsoft Teams](https://www.microsoft.com/en-us/microsoft-teams/group-chat-software) - Microsoft Teams is an all-in-one communication and collaboration platform that enables remote teams to chat, meet, share files, and collaborate on documents in real-time with integration to the Microsoft 365 ecosystem. ([Read more](/details/microsoft-teams.md)) `Video Conferencing` `Chat` `Microsoft 365`
-- [Zoom](https://zoom.us) - Zoom is a video conferencing software that enables face-to-face virtual meetings, real-time collaboration, and content sharing for remote teams. It replicates the in-person meeting experience across different locations. ([Read more](/details/zoom.md)) `Video Conferencing` `Remote Work` `Collaboration`
+Key features include:
+- Organize conversations into public or private channels
+- Searchable message history
+- Integration with 2,500+ third-party apps
+- File sharing and screen sharing capabilities
+- Customizable workflows
+
+Slack has become one of the most widely adopted communication tools for distributed teams due to its intuitive interface and robust integration ecosystem. ([Read more](/details/slack.md)) `Real Time` `team collaboration` `Cloud Based`
+
+## Cloud Storage
+
+- [Dropbox](https://www.dropbox.com) - Dropbox is a cloud storage and file-sharing platform that enables remote teams to securely store, share, and collaborate on files. Key capabilities include:
+- Real-time document editing with version history
+- Secure file sharing with custom access permissions
+- Integration with 1,000+ third-party applications
+- AI-powered file search and organization
+- Offline file access
+
+Dropbox is widely used by remote teams for its reliable file synchronization and collaboration tools. ([Read more](/details/dropbox.md)) `cloud storage` `file sharing` `document collaboration`
+- [Google Drive](https://www.google.com/drive) - Google Drive is a cloud storage solution that provides remote teams with the ability to store, share, and collaborate on files in real-time.
+
+Key features include:
+- Real-time document editing with multiple users
+- Integration with Google Workspace apps (Docs, Sheets, Slides)
+- Version history and file recovery
+- Access control and permission management
+- AI-powered file search
+
+Google Drive is widely adopted by remote teams for its seamless integration with other Google services and robust collaboration features. ([Read more](/details/google-drive.md)) `cloud storage` `file sharing` `document collaboration`
 
 ## Document Management
 
@@ -32,13 +59,51 @@ Organizes communication into project-specific channels, supports file sharing, a
 
 ## Project Management
 
-- [Asana](https://asana.com) - Asana is a project management tool that helps remote teams track tasks, manage workloads, and collaborate efficiently with real-time updates and customizable workflows. ([Read more](/details/asana.md)) `Task Tracking` `Workflow Automation` `Team Collaboration`
+- [Asana](https://asana.com) - Asana is a project management platform that helps remote teams organize, track, and manage their work.
+
+Key features include:
+- Visual task boards and timelines
+- Customizable workflows
+- Team collaboration with comments and @mentions
+- Integration with 100+ tools including Google Workspace, Microsoft 365, and Zoom
+
+Asana provides a structured approach to project management while maintaining flexibility for remote team needs. ([Read more](/details/asana.md)) `task management` `team collaboration` `Cloud Based`
 
 ## Task Management
 
 - [ClickUp](https://clickup.com) - ClickUp is a versatile project management platform that integrates with Microsoft Teams, offering customizable task management, scheduling, and collaboration tools for remote teams. ([Read more](/details/clickup.md)) `Customization` `Scheduling` `Microsoft-Teams-integration`
 - [Linear](https://linear.app) - Linear is a task and issue management platform designed for remote teams, offering real-time synchronization, keyboard-first design, and agile project tracking capabilities. ([Read more](/details/linear.md)) `Agile` `Issue Tracking` `Project Management`
 - [Trello](https://trello.com) - Trello is a visual project management tool that uses boards, lists, and cards to help remote teams organize tasks, track progress, and collaborate in real-time. ([Read more](/details/trello.md)) `Agile` `Visual Boards` `Microsoft-Teams-integration`
+
+## Team Communication
+
+- [Flock](https://www.flock.com/) - A team collaboration platform offering integrated chat, video conferencing, file sharing, and app integrations to streamline remote team workflows. ([Read more](/details/flock.md)) `Chat` `Video Conferencing` `Integrations`
+- [Google Meet](https://meet.google.com) - A secure video conferencing tool integrated with Google Workspace, offering real-time collaboration, screen sharing, and extended meeting durations for remote teams. ([Read more](/details/google-meet.md)) `Video Conferencing` `Google Workspace` `Collaboration`
+- [Microsoft Teams](https://www.microsoft.com/en-us/microsoft-teams/group-chat-software) - Microsoft Teams is an all-in-one communication and collaboration platform that enables remote teams to chat, meet, share files, and collaborate on documents in real-time with integration to the Microsoft 365 ecosystem. ([Read more](/details/microsoft-teams.md)) `Video Conferencing` `Chat` `Microsoft 365`
+- [Zoom](https://zoom.us) - Zoom is a video conferencing software that enables face-to-face virtual meetings, real-time collaboration, and content sharing for remote teams. It replicates the in-person meeting experience across different locations. ([Read more](/details/zoom.md)) `Video Conferencing` `Remote Work` `Collaboration`
+
+## Time Tracking
+
+- [Clockify](https://clockify.me) - Clockify is a free time tracking tool that helps remote teams monitor work hours and project progress. It offers intuitive timers, detailed reports, and integration with multiple project management platforms.
+
+Key features include:
+- Free unlimited time tracking
+- Project and task categorization
+- Exportable timesheets and reports
+- Integration with Jira, Trello, and Asana
+- Team time tracking and management
+
+Clockify is popular among remote teams for its cost-effective solution and comprehensive reporting features. ([Read more](/details/clockify.md)) `time tracking` `project management` `Free`
+- [Toggl Track](https://toggl.com/track) - Toggl Track is a time tracking tool designed for remote teams and freelancers, offering an intuitive interface for tracking work hours and generating detailed reports.
+
+Key features include:
+- Simple start/stop timer for time tracking
+- Project and task categorization
+- Real-time reporting and analytics
+- Integration with 100+ tools like Asana, Jira, and Slack
+- Invoicing and billing support
+
+Toggl Track is widely used by remote teams for its ease of use and robust reporting capabilities. ([Read more](/details/toggl-track.md)) `time tracking` `project management` `Billing`
 
 
 ## ™️ Legal
