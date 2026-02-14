@@ -5,55 +5,84 @@ Directory for Remote Team Tools
 
 ## 📑 Table of Contents
 
-- [Communication Tools (7)](#communication-tools)
-- [Project Management (6)](#project-management)
-- [Document Management (3)](#document-management)
-- [Task Management (5)](#task-management)
+- [Communication (4)](#communication)
+- [Knowledge Management (1)](#knowledge-management)
+- [Office Productivity (1)](#office-productivity)
+- [Project Management (7)](#project-management)
+- [Task Management (3)](#task-management)
+- [Video Conferencing (1)](#video-conferencing)
 - [Cloud Storage (2)](#cloud-storage)
+- [Collaboration & Design (1)](#collaboration--design)
+- [Communication Tools (5)](#communication-tools)
+- [Database & Automation (1)](#database--automation)
+- [Document Management (2)](#document-management)
 - [Employee Engagement (4)](#employee-engagement)
-- [Scheduling & Time Management (1)](#scheduling--time-management)
-- [Team Communication (9)](#team-communication)
+- [Scheduling (1)](#scheduling)
+- [Team Communication (6)](#team-communication)
 - [Time Tracking (3)](#time-tracking)
 - [Workflow Automation (1)](#workflow-automation)
 
 
+## Communication
+
+- [Microsoft Teams](https://www.microsoft.com/en-us/microsoft-teams/group-chat-software) - A unified collaboration platform that integrates chat, video meetings, file storage, and third-party app integrations into a single workspace. Teams is designed to keep remote teams connected and organized. ([Read more](/details/microsoft-teams.md)) `Messaging` `Video Conferencing` `Office Integration`
+- [Slack](https://slack.com) - A team communication and collaboration platform that centralizes conversations, file sharing, and integrations in organized channels and direct messages. Slack enables real-time communication and reduces reliance on email for distributed teams. ([Read more](/details/slack.md)) `Messaging` `Team Collaboration` `Integrations`
+- [Lark](https://www.larksuite.com) - An all-in-one business collaboration platform that integrates messaging, video conferencing, document management, and project management. Lark (Larksuite) is designed to reduce app-switching and provide unified team communication. ([Read more](/details/lark.md)) `Unified Collaboration` `Messaging` `All In One`
+- [Loom](https://loom.com) - A video messaging tool that allows teams to record and share quick videos instead of writing lengthy messages or emails. Loom simplifies asynchronous communication for remote teams with easy-to-share video clips. ([Read more](/details/loom.md)) `Video Messaging` `Asynchronous Communication` `Screen Recording`
+
+## Knowledge Management
+
+- [Notion](https://notion.so) - An all-in-one workspace combining documents, databases, wikis, and project management in a flexible, customizable platform. Notion allows teams to consolidate documentation, knowledge management, and workflow tracking in a single location. ([Read more](/details/notion.md)) `Documentation` `Databases` `Customizable`
+
+## Office Productivity
+
+- [Google Workspace](https://workspace.google.com) - A suite of cloud-based productivity and collaboration tools including Gmail, Google Drive, Docs, Sheets, Slides, and Meet. Google Workspace provides comprehensive tools for document creation, collaboration, and communication. ([Read more](/details/google-workspace.md)) `Document Collaboration` `Cloud Storage` `Communication`
+
+## Project Management
+
+- [Asana](https://asana.com) - A comprehensive work management platform that helps teams track tasks, projects, conversations, and deadlines. Asana enables visibility across all work and facilitates collaboration without relying on email. ([Read more](/details/asana.md)) `Task Tracking` `Project Planning` `Team Collaboration`
+- [Basecamp](https://basecamp.com) - A straightforward project management and team communication tool that keeps teams organized with message boards, task lists, schedules, and file sharing. Basecamp emphasizes simplicity and includes all features in a flat-rate pricing model. ([Read more](/details/basecamp.md)) `Team Communication` `Task Management` `Simple Interface`
+- [ClickUp](https://clickup.com) - A comprehensive project management and productivity platform offering extensive customization for tasks, goals, and workflows. ClickUp combines multiple project management views and powerful automation capabilities in a single platform. ([Read more](/details/clickup.md)) `Task Management` `Goal Tracking` `Workflow Automation`
+- [monday.com](https://monday.com) - A flexible work operating system that helps teams manage projects, workflows, and collaboration. monday.com offers intuitive visual project management with customizable templates and integrations for diverse team needs. ([Read more](/details/mondaycom.md)) `Workflow Management` `Team Collaboration` `Customizable`
+- [Mural](https://www.mural.co) - An AI-powered visual collaboration workspace designed for structured facilitation and collaborative design thinking. Mural provides method guides, template libraries, and intelligent features like mind mapping and clustering, trusted by 95% of the Fortune 100 for collaborative innovation. ([Read more](/details/mural.md)) `Visual Collaboration` `Design Thinking` `Real Time Collaboration`
+- [Trello](https://trello.com) - A visual project management tool using Kanban boards to organize tasks and workflows. Trello provides a simple, intuitive interface for teams to track progress and collaborate on projects. ([Read more](/details/trello.md)) `Kanban` `Visual Organization` `Task Tracking`
+- [Wrike](https://www.wrike.com) - An enterprise-grade project management and collaboration platform designed for complex workflows and large teams. Wrike provides advanced resource management, portfolio planning, and real-time visibility across distributed teams. ([Read more](/details/wrike.md)) `Enterprise Project Management` `Resource Planning` `Team Collaboration`
+
+## Task Management
+
+- [Jira](https://www.atlassian.com/software/jira) - A comprehensive issue and project tracking software by Atlassian designed for software development teams. Jira supports agile methodologies with Scrum and Kanban boards, customizable workflows, and extensive integrations, making it the industry standard for development team collaboration. ([Read more](/details/jira.md)) `Issue Tracking` `Agile` `Project Management`
+- [Linear](https://linear.app) - Agile issue tracking with real-time sync, keyboard-first interface, and cycle-based workload management. ([Read more](/details/linear.md)) `Agile` `Issue Tracking` `Project Management`
+- [Sunsama](https://sunsama.com) - Daily team planning and focus tool that helps remote teams organize priorities, stay focused, and maintain asynchronous communication. Integrates with existing tools to create a unified daily workflow. ([Read more](/details/sunsama.md)) `Daily Planning` `Focus` `Team Collaboration`
+
+## Video Conferencing
+
+- [Zoom](https://zoom.us) - A video conferencing platform that enables face-to-face communication for remote teams through high-quality video meetings, webinars, and group calls. Zoom supports screen sharing, recording, and virtual backgrounds. ([Read more](/details/zoom.md)) `Video Meetings` `Screen Sharing` `Webinars`
+
+## Cloud Storage
+
+- [Dropbox](https://www.dropbox.com) - Secure cloud storage with file sharing, real-time collaboration, version control, and 1000+ integrations. ([Read more](/details/dropbox.md)) `cloud storage` `file sharing` `document collaboration`
+- [Google Drive](https://www.google.com/drive) - Cloud storage with real-time collaboration, AI search, and seamless Google Workspace integration. ([Read more](/details/google-drive.md)) `cloud storage` `file sharing` `document collaboration`
+
+## Collaboration & Design
+
+- [Miro](https://miro.com) - A digital collaboration platform providing an infinite canvas for visual thinking, brainstorming, and planning. Miro enables remote teams to work together on ideation, design, and process planning in real-time. ([Read more](/details/miro.md)) `Visual Collaboration` `Brainstorming` `Diagramming`
+
 ## Communication Tools
 
-- [Loom](https://www.loom.com) - An AI-powered video messaging platform for asynchronous communication, allowing teams to record and share screen and camera videos with automatic transcription, summaries, and chapter generation. Part of the Atlassian suite, Loom reduces meeting overhead for distributed teams. ([Read more](/details/loom.md)) `Video Messaging` `Asynchronous Communication` `Ai Powered`
-- [Slack](https://slack.com) - Real-time messaging platform with channels, direct messages, and 2,500+ app integrations. ([Read more](/details/slack.md)) `Real Time` `team collaboration` `Cloud Based`
 - [Canva](https://www.canva.com) - Drag-and-drop design platform with built-in whiteboard and collaboration features for creating visual content, presentations, and documents. Enables non-designers to create professional graphics for team communication. ([Read more](/details/canva.md)) `Visual Collaboration` `Design` `Real Time Collaboration`
 - [FigJam](https://www.figma.com/figjam/) - Collaborative whiteboard and brainstorming tool by Figma designed for teams to ideate, solve problems, and run interactive workshops together in real-time. Features interactive templates, stickies, infinite canvas, and seamless Figma integration. ([Read more](/details/figjam.md)) `Whiteboarding` `Visual Collaboration` `Real Time Collaboration`
 - [Hyperise](https://hyperise.io) - Personalized video tool that automatically generates personalized video messages at scale. Helps remote teams create authentic, one-to-one communication at scale for outreach, onboarding, and team engagement. ([Read more](/details/hyperise.md)) `Video Messaging` `Asynchronous Communication` `Automation`
 - [Lucidspark](https://lucid.co/lucidspark) - Virtual whiteboard and brainstorming platform designed for remote teams to visualize ideas, collaborate in real-time, and create deliverables from brainstorming sessions. Includes templates for standups, sprint planning, and retrospectives. ([Read more](/details/lucidspark.md)) `Whiteboarding` `Visual Collaboration` `Real Time Collaboration`
 - [Otter.ai](https://otter.ai) - AI-powered meeting transcription and note-taking platform that automatically records, transcribes, and summarizes meetings for remote teams. Helps teams stay on the same page with searchable meeting records and action item tracking. ([Read more](/details/otter-ai.md)) `Ai Powered` `Meeting Transcription` `Team Collaboration`
 
-## Project Management
+## Database & Automation
 
-- [Miro](https://miro.com) - A digital whiteboarding and visual collaboration platform with an infinite canvas for brainstorming, planning, and designing. Miro features AI-powered clustering, 5,000+ templates, and real-time collaboration tools designed for distributed teams to ideate and visualize projects together. ([Read more](/details/miro.md)) `Visual Collaboration` `Whiteboarding` `Real Time Collaboration`
-- [Monday.com](https://monday.com) - A flexible work management platform offering visual project management with Gantt charts, roadmaps, and customizable dashboards. Monday.com supports multiple methodologies (Kanban, Scrum, Waterfall) and features AI automation through Monday Sidekick for cross-functional team collaboration. ([Read more](/details/mondaycom.md)) `Project Management` `Workflow Automation` `Customization`
-- [Asana](https://asana.com) - Cloud-based project management tool with task tracking, Kanban boards, Gantt charts, and 100+ integrations. ([Read more](/details/asana.md)) `task management` `team collaboration` `Cloud Based`
-- [Basecamp](https://basecamp.com) - A simple, user-friendly project management platform that keeps remote teams organized and connected through centralized communication, task management, and file sharing. Basecamp is designed for teams that prefer simplicity over complexity, with an asynchronous-first approach ideal for distributed teams across time zones. ([Read more](/details/basecamp.md)) `Asynchronous Communication` `Team Collaboration` `Project Tracking`
-- [Mural](https://www.mural.co) - An AI-powered visual collaboration workspace designed for structured facilitation and collaborative design thinking. Mural provides method guides, template libraries, and intelligent features like mind mapping and clustering, trusted by 95% of the Fortune 100 for collaborative innovation. ([Read more](/details/mural.md)) `Visual Collaboration` `Design Thinking` `Real Time Collaboration`
-- [Wrike](https://www.wrike.com) - An enterprise-level work management platform that provides powerful project management, team collaboration, and workflow automation capabilities. Wrike supports agile and waterfall methodologies and features AI-powered tools for task management, reporting, and productivity optimization across distributed teams. ([Read more](/details/wrike.md)) `Work Management` `Ai Powered` `Workflow Automation`
+- [Airtable](https://airtable.com) - A low-code platform that combines spreadsheet functionality with database capabilities, enabling teams to create custom applications without coding. Airtable is ideal for managing complex data and building team workflows. ([Read more](/details/airtable.md)) `Database` `Low Code` `Automation`
 
 ## Document Management
 
-- [Notion](https://www.notion.com) - An all-in-one AI workspace combining documents, databases, wikis, and project management in a single flexible platform. Notion integrates AI agents for note-taking, writing, search, and automation, helping remote teams centralize their knowledge and workflows. ([Read more](/details/notion.md)) `Document Collaboration` `Ai Powered` `Real Time Collaboration`
 - [Almanac](https://www.getalmanac.com) - Cloud document management with real-time collaboration, version tracking, and integrations. ([Read more](/details/almanac.md)) `Cloud Storage` `Real Time Collaboration`
 - [Confluence](https://www.atlassian.com/software/confluence) - A team workspace by Atlassian for collaborative documentation and knowledge sharing. Confluence enables remote teams to create, organize, and maintain living documentation as a single source of truth with real-time collaboration and robust integration with development tools. ([Read more](/details/confluence.md)) `Document Collaboration` `Documentation` `Team Collaboration`
-
-## Task Management
-
-- [Jira](https://www.atlassian.com/software/jira) - A comprehensive issue and project tracking software by Atlassian designed for software development teams. Jira supports agile methodologies with Scrum and Kanban boards, customizable workflows, and extensive integrations, making it the industry standard for development team collaboration. ([Read more](/details/jira.md)) `Issue Tracking` `Agile` `Project Management`
-- [ClickUp](https://clickup.com) - Customizable task management platform with scheduling, ClickApps, and Microsoft Teams integration. ([Read more](/details/clickup.md)) `Customization` `Scheduling` `Microsoft-Teams-integration`
-- [Linear](https://linear.app) - Agile issue tracking with real-time sync, keyboard-first interface, and cycle-based workload management. ([Read more](/details/linear.md)) `Agile` `Issue Tracking` `Project Management`
-- [Sunsama](https://sunsama.com) - Daily team planning and focus tool that helps remote teams organize priorities, stay focused, and maintain asynchronous communication. Integrates with existing tools to create a unified daily workflow. ([Read more](/details/sunsama.md)) `Daily Planning` `Focus` `Team Collaboration`
-- [Trello](https://trello.com) - Visual project management with drag-and-drop cards, boards, and real-time collaboration. ([Read more](/details/trello.md)) `Agile` `Visual Boards` `Microsoft-Teams-integration`
-
-## Cloud Storage
-
-- [Dropbox](https://www.dropbox.com) - Secure cloud storage with file sharing, real-time collaboration, version control, and 1000+ integrations. ([Read more](/details/dropbox.md)) `cloud storage` `file sharing` `document collaboration`
-- [Google Drive](https://www.google.com/drive) - Cloud storage with real-time collaboration, AI search, and seamless Google Workspace integration. ([Read more](/details/google-drive.md)) `cloud storage` `file sharing` `document collaboration`
 
 ## Employee Engagement
 
@@ -62,9 +91,9 @@ Directory for Remote Team Tools
 - [Rippling](https://www.rippling.com) - Comprehensive workforce management platform that unifies HR, payroll, benefits, IT, and finance for distributed teams. Provides end-to-end workforce management with seamless data flow across all systems. ([Read more](/details/rippling.md)) `All In One` `Payroll` `Workforce Management`
 - [Workday Peakon Employee Voice](https://www.peakon.com/) - Employee engagement platform with integrated surveys, instant insights, and Microsoft Teams integration. ([Read more](/details/workday-peakon-employee-voice.md)) `Survey` `Engagement` `Microsoft Teams`
 
-## Scheduling & Time Management
+## Scheduling
 
-- [Calendly](https://calendly.com) - A scheduling automation platform that eliminates back-and-forth emails by allowing clients and team members to book meetings directly from your calendar. Calendly integrates with Google, Outlook, Office 365, and other calendar systems to manage availability across multiple time zones automatically. ([Read more](/details/calendly.md)) `Scheduling` `Automation` `Time Zone Management`
+- [Calendly](https://calendly.com) - A scheduling automation tool that eliminates back-and-forth emails by allowing others to book meetings based on your availability. Calendly integrates with calendar and video conferencing tools to streamline meeting coordination. ([Read more](/details/calendly.md)) `Meeting Scheduling` `Automation` `Calendar Sync`
 
 ## Team Communication
 
@@ -73,16 +102,13 @@ Directory for Remote Team Tools
 - [Flock](https://www.flock.com/) - Team communication platform with chat, video conferencing, file sharing, and app integrations. ([Read more](/details/flock.md)) `Chat` `Video Conferencing` `Integrations`
 - [Google Meet](https://meet.google.com) - Video conferencing with Google Workspace integration, screen sharing, and cloud recording. ([Read more](/details/google-meet.md)) `Video Conferencing` `Google Workspace` `Collaboration`
 - [Keeper Password Manager](https://www.keepersecurity.com/enterprise-password-manager.html) - Zero-knowledge enterprise password manager and secrets management solution designed for teams that require end-to-end encryption, zero-trust security, and secure credential sharing across remote workforces. ([Read more](/details/keeper.md)) `Security` `Team Collaboration` `Zero Trust`
-- [Lark](https://www.larksuite.com) - An all-in-one productivity superapp that integrates chat, video conferencing, document collaboration, project management, and workflow automation in a single unified platform. Developed by ByteDance, Lark provides a complete alternative to using multiple disparate tools for remote team communication and collaboration. ([Read more](/details/lark.md)) `All In One` `Collaboration` `Workflow Automation`
-- [Microsoft Teams](https://www.microsoft.com/en-us/microsoft-teams/group-chat-software) - All-in-one collaboration platform with chat, video meetings, file sharing, and Microsoft 365 integration. ([Read more](/details/microsoft-teams.md)) `Video Conferencing` `Chat` `Microsoft 365`
 - [Sembly AI](https://www.sembly.ai) - An AI-powered meeting assistant that automates meeting transcription, summarization, and collaboration workflows. Sembly captures multilingual meetings, extracts key decisions and action items, and integrates with team communication platforms to turn meetings into actionable insights and organized documentation. ([Read more](/details/sembly-ai.md)) `Ai Powered` `Meeting Transcription` `Workflow Automation`
-- [Zoom](https://zoom.us) - Video conferencing platform with screen sharing, recording, and meeting transcription. ([Read more](/details/zoom.md)) `Video Conferencing` `Remote Work` `Collaboration`
 
 ## Time Tracking
 
 - [Clockify](https://clockify.me) - Free time tracking tool with unlimited timers, detailed reports, and integrations with Jira, Trello, and Asana. ([Read more](/details/clockify.md)) `time tracking` `project management` `Free`
 - [Hubstaff](https://hubstaff.com) - A comprehensive time tracking and workforce management platform for remote, hybrid, and field teams. Hubstaff combines automated time tracking with activity monitoring, detailed reporting, and integrations with project management and payroll tools to help organizations track productivity and manage distributed teams effectively. ([Read more](/details/hubstaff.md)) `Time Tracking` `Workforce Management` `Productivity Monitoring`
-- [Toggl Track](https://toggl.com/track) - Time tracking and invoicing tool with 100+ integrations, detailed reports, and team management. ([Read more](/details/toggl-track.md)) `time tracking` `project management` `Billing`
+- [Toggl Track](https://toggl.com/track) - A time tracking and productivity monitoring tool that helps remote teams track work hours and generate insights. Toggl Track provides detailed reporting on how time is spent across projects and tasks. ([Read more](/details/toggl-track.md)) `Time Tracking` `Productivity` `Reporting`
 
 ## Workflow Automation
 
