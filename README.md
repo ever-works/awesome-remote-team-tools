@@ -8,15 +8,17 @@ Directory for Remote Team Tools
 - [Knowledge Management (2)](#knowledge-management)
 - [Productivity Monitoring (1)](#productivity-monitoring)
 - [Project Management (11)](#project-management)
-- [Task Management (8)](#task-management)
+- [Task Management (7)](#task-management)
+- [AI Tools (2)](#ai-tools)
 - [All-in-One Suites (2)](#all-in-one-suites)
-- [Cloud Storage (1)](#cloud-storage)
-- [Collaboration (3)](#collaboration)
+- [Collaboration (4)](#collaboration)
 - [Communication (8)](#communication)
 - [Communication Tools (5)](#communication-tools)
 - [Database & Automation (1)](#database--automation)
 - [Digital Whiteboarding (1)](#digital-whiteboarding)
+- [Digital Whiteboarding Tools (1)](#digital-whiteboarding-tools)
 - [Document Management (2)](#document-management)
+- [Document Processing (1)](#document-processing)
 - [Employee Engagement (4)](#employee-engagement)
 - [Employee Recognition (2)](#employee-recognition)
 - [File Storage/Collaboration (1)](#file-storagecollaboration)
@@ -26,6 +28,7 @@ Directory for Remote Team Tools
 - [Remote Access (1)](#remote-access)
 - [Scheduling (1)](#scheduling)
 - [Spreadsheets (1)](#spreadsheets)
+- [Task Management Tools (1)](#task-management-tools)
 - [Team Communication (6)](#team-communication)
 - [Time Management (1)](#time-management)
 - [Time Tracking (3)](#time-tracking)
@@ -62,23 +65,24 @@ Directory for Remote Team Tools
 - [Asana](https://asana.com) - Work management platform for organizing, tracking, and managing projects with features like timelines, task assignments, and cross-functional project tracking. ([Read more](/details/asana.md)) `Project Management` `Workflow Automation` `Cross Functional Tracking`
 - [Briefmatic](https://briefmatic.com) - Centralized task management platform that aggregates tasks from email, chat, design tools, and calendar apps into a unified workflow view for remote teams. ([Read more](/details/briefmatic.md)) `Integration` `Remote Work` `Task Automation`
 - [Linear](https://linear.app) - Agile issue tracking with real-time sync, keyboard-first interface, and cycle-based workload management. ([Read more](/details/linear.md)) `Agile` `Issue Tracking` `Project Management`
-- [Monday.com](https://monday.com) - Visual work management platform for organizing projects, workflows, and tasks through customizable boards, dashboards, and automation. Known for flexible, drag-and-drop interfaces for teams across marketing, sales, and operations. ([Read more](/details/mondaycom.md)) `Visual Project Management` `Workflow Automation` `Cross Functional Teams`
 - [Sunsama](https://sunsama.com) - Daily team planning and focus tool that helps remote teams organize priorities, stay focused, and maintain asynchronous communication. Integrates with existing tools to create a unified daily workflow. ([Read more](/details/sunsama.md)) `Daily Planning` `Focus` `Team Collaboration`
 - [Todoist](https://todoist.com) - Minimalist task management tool with natural language input and flexible project views for individuals and small teams to track tasks efficiently. ([Read more](/details/todoist.md)) `Task Tracker` `Natural Lang` `Personal Organization`
 - [Trello](https://trello.com) - Visual project management tool using Kanban boards for organizing tasks, projects, and workflows with simplicity and ease of use across teams of all sizes. ([Read more](/details/trello.md)) `Kanban Boards` `Visual Task Management` `Lightweight Projects`
+
+## AI Tools
+
+- [Fathom AI](https://fathom.ai/) - Fathom AI is an AI-powered meeting assistant that automatically records, transcribes, and summarizes video calls on platforms like Zoom, Google Meet, and Microsoft Teams, helping users focus on conversations. ([Read more](/details/fathom-ai.md)) `AI` `meeting assistant` `Transcription`
+- [Vibe Bot](https://vibe.us/products/vibe-bot/) - Vibe Bot is a standalone AI teammate designed for physical meeting rooms that automatically records, transcribes, and summarizes video calls, capturing speaker identification, whiteboard content, and turning discussions into actionable tasks. ([Read more](/details/vibe-bot.md)) `AI` `meeting assistant` `hybrid work`
 
 ## All-in-One Suites
 
 - [Google Workspace](https://workspace.google.com) - Cloud-based productivity and collaboration suite integrating Gmail, Docs, Drive, Meet, Calendar, and Chat with real-time coauthoring and built-in AI features like Gemini. Ideal for email, calendar, docs, and meetings in the browser. ([Read more](/details/google-workspace.md)) `Cloud Storage` `Productivity Suite` `Real Time Collaboration`
 - [Microsoft 365](https://www.microsoft.com/microsoft-365) - Comprehensive productivity suite combining Office apps, cloud storage (OneDrive), video conferencing (Teams), and collaboration tools with integrated security and admin controls. Designed for structured file sharing and enterprise workflows. ([Read more](/details/microsoft-365.md)) `Office Suite` `Cloud Storage` `Video Conferencing`
 
-## Cloud Storage
-
-- [Google Drive](https://www.google.com/drive) - Cloud storage with real-time collaboration, AI search, and seamless Google Workspace integration. ([Read more](/details/google-drive.md)) `cloud storage` `file sharing` `document collaboration`
-
 ## Collaboration
 
 - [Dropbox](https://www.dropbox.com) - Dropbox is a cloud storage and file-sharing platform that enables remote teams to collaborate on documents, sync files across devices, and securely share files. ([Read more](/details/dropbox.md)) `cloud storage` `file sharing` `document sync`
+- [Google Drive](https://workspace.google.com/intl/ru/products/drive/) - Google Drive offers a generous 15gb of free storage for personal use. The web interface is simple and intuitive, making it easy for users to store, access, and share files. The platform removes productivity bottlenecks by allowing remote teams to share files easily and collaborate on documents, spreadsheets, and presentations. ([Read more](/details/google-drive.md)) `file storage` `document sharing` `Collaboration`
 - [ONLYOFFICE DocSpace](https://onlyoffice.com) - Room-based collaboration platform with real-time document co-editing, secure access control, and built-in AI tools for content analysis and workflow automation. ([Read more](/details/onlyoffice-docspace.md)) `document management` `real-time editing` `AI integration`
 - [Whimsical](https://whimsical.com) - Whimsical is a whiteboarding and mind mapping tool that enables remote teams to brainstorm ideas, create flowcharts, and collaborate visually on projects. ([Read more](/details/whimsical.md)) `Whiteboarding` `mind mapping` `visual brainstorming`
 
@@ -109,10 +113,18 @@ Directory for Remote Team Tools
 
 - [Miro](https://miro.com) - Online visual collaboration platform with infinite digital whiteboards for brainstorming, mapping, and project planning with real-time multi-cursor support. ([Read more](/details/miro.md)) `Whiteboard` `Collaborative Design` `Retrospectives`
 
+## Digital Whiteboarding Tools
+
+- [Vibe Canvas](https://vibe.us/canvas/) - Vibe Canvas is an interactive, infinite digital whiteboard platform designed for real-time collaboration, brainstorming, and presentations. It is accessible on touchscreens, tablets, and computers. ([Read more](/details/vibe-canvas.md)) `Whiteboard` `Collaboration` `Touchscreen`
+
 ## Document Management
 
 - [Almanac](https://www.getalmanac.com) - Cloud document management with real-time collaboration, version tracking, and integrations. ([Read more](/details/almanac.md)) `Cloud Storage` `Real Time Collaboration`
 - [Confluence](https://www.atlassian.com/software/confluence) - A team workspace by Atlassian for collaborative documentation and knowledge sharing. Confluence enables remote teams to create, organize, and maintain living documentation as a single source of truth with real-time collaboration and robust integration with development tools. ([Read more](/details/confluence.md)) `Document Collaboration` `Documentation` `Team Collaboration`
+
+## Document Processing
+
+- [Abbyy FineReader](https://pdf.abbyy.com/) - Abbyy FineReader is a powerful PDF editor with robust optical character recognition (OCR) capabilities. It excels at converting scanned documents, images, and PDFs into editable and searchable text formats, making it ideal for digitizing archives and complex documents. The tool also features a screen capture utility for extracting text from any visible content on a Windows PC. ([Read more](/details/abbyy-finereader.md)) `OCR` `PDF editing` `document conversion`
 
 ## Employee Engagement
 
@@ -160,6 +172,10 @@ Provides basic communication tools and automated milestone recognition for small
 ## Spreadsheets
 
 - [Smartsheet](https://smartsheet.com) - Advanced spreadsheet-based collaboration tool for accountancy and financial teams. Offers custom forms, automated workflows, and detailed reporting capabilities. ([Read more](/details/smartsheet.md)) `Formulas` `Automation` `Financial`
+
+## Task Management Tools
+
+- [Monday.com](https://monday.com/) - Monday.com is a cloud-based 'Work OS' that helps teams manage projects, workflows, and daily tasks through a visual, customizable, and collaborative software. It acts as a central hub for organizing all types of work, known for its flexible, drag-and-drop interface. ([Read more](/details/mondaycom.md)) `work management` `CRM` `Automation`
 
 ## Team Communication
 
