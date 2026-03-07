@@ -1,8 +1,6 @@
 # Remote Team Tools
 
 Directory for Remote Team Tools
-
-
 ## 📑 Table of Contents
 
 - [Knowledge Management (2)](#knowledge-management)
