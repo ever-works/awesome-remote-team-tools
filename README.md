@@ -36,7 +36,7 @@ Directory for Remote Team Tools
 - [Security & Privacy (1)](#security--privacy)
 - [Spreadsheets (1)](#spreadsheets)
 - [Task Management Tools (1)](#task-management-tools)
-- [Team Communication (13)](#team-communication)
+- [Team Communication (14)](#team-communication)
 - [Time Management (1)](#time-management)
 - [Time Tracking (11)](#time-tracking)
 - [Video Conferencing (6)](#video-conferencing)
@@ -291,6 +291,7 @@ Provides basic communication tools and automated milestone recognition for small
 
 - [1Password](https://1password.com) - Team password manager and secrets management solution that provides secure credential storage, credential sharing, and access control for distributed teams. Features zero-knowledge encryption and enterprise-grade security. ([Read more](/details/1password.md)) `Security` `Team Collaboration` `Cloud Based`
 - [Beekeeper](https://www.beekeeper.com) - Communication and collaboration platform designed specifically for frontline and deskless workforces. Enables organizations to connect non-desk employees with company communications, scheduling, task management, and peer-to-peer messaging through a mobile-first approach. ([Read more](/details/beekeeper.md)) `Frontline Workers` `Mobile First` `Deskless Workforce`
+- [Duckist](https://duckist.com) - An online message encryption service that enables secure, self-destructing communication for remote teams. Messages are encrypted, sent via a link, and can be configured to expire after a set number of views or a specific time period (1 day, 1 week, 1 month). ([Read more](/details/duckist.md)) `Encryption` `Secure Messaging` `Self Destructing`
 - [Fellow](https://fellow.ai) - An AI meeting notetaker that records, transcribes, and summarizes meetings across all major video conferencing platforms. Fellow extracts decisions and action items automatically and integrates with CRM, project management, and communication tools to automate post-meeting workflows. ([Read more](/details/fellow.md)) `Ai Powered` `Meeting Transcription` `Automation`
 - [Flock](https://www.flock.com/) - Team communication platform with chat, video conferencing, file sharing, and app integrations. ([Read more](/details/flock.md)) `Chat` `Video Conferencing` `Integrations`
 - [Front](https://front.com/) - Omnichannel shared inbox platform that centralizes email, live chat, social media, and SMS into one unified workspace with internal comments, collision detection, shared drafts, and AI-powered collaboration for customer-facing teams. ([Read more](/details/front.md)) `Shared Inbox` `Email Management` `Omnichannel`
