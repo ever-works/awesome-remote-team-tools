@@ -348,6 +348,10 @@ Provides basic communication tools and automated milestone recognition for small
 - [Zapier](https://zapier.com) - A leading workflow automation platform that connects 8,000+ applications without coding, enabling remote teams to automate data movement between tools and build complex automation workflows. Zapier helps eliminate manual, repetitive tasks and ensures information flows seamlessly across your tech stack. ([Read more](/details/zapier.md)) `Automation` `Integrations` `Workflow`
 
 
+## ⭐ Star History
+
+[![Star History Chart](https://stats-github.ever.works/svg?repos=ever-works/awesome-remote-team-tools&type=Date)](https://stats-github.ever.works/#ever-works/awesome-remote-team-tools&Date)
+
 ## ™️ Legal
 
 All product names, logos, and brands are the property of their respective owners. All company, product, and service names used in this repository, related repositories, and associated websites are for identification purposes only. The use of these names, logos, and brands does not imply endorsement, affiliation, or sponsorship.
